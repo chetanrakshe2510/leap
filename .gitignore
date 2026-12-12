@@ -1,0 +1,59 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.pytest_cache/
+.coverage
+htmlcov/
+coverage_html/
+*.egg-info/
+dist/
+build/
+*.egg
+*.whl
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Environment variables & secrets
+.env
+**/.env
+
+# Generated artifacts, logs & media outputs
+generated/
+**/generated/
+media/
+**/media/
+*.log
+*.mp4
+*.mp3
+*.wav
+*.srt
+backend/leap/saved_scenes/*
+!backend/leap/saved_scenes/.gitkeep
+frontend/public/videos/*
+!frontend/public/videos/.gitkeep
+
+# Frontend
+node_modules/
+frontend/dist/
+.cache/
+.npm/
+.yarn/
+coverage/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*.bak
